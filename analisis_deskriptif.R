@@ -9,3 +9,6 @@ summary(mtcars)
 # Menghitung Rata-rata MPG (Miles Per Gallon)
 rata_rata_mpg <- mean(mtcars$mpg)
 print(paste("Rata-rata MPG adalah:", rata_rata_mpg))
+
+# Melihat 6 baris pertama data
+head(mtcars)
