@@ -14,3 +14,5 @@ print(paste("Rata-rata MPG adalah:", rata_rata_mpg))
 head(mtcars)
 
 hist(mtcars$mpg)
+
+# Update dilakukan langsung melalui GitHub Editor
