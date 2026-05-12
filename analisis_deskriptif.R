@@ -12,3 +12,5 @@ print(paste("Rata-rata MPG adalah:", rata_rata_mpg))
 
 # Melihat 6 baris pertama data
 head(mtcars)
+
+hist(mtcars$mpg)
